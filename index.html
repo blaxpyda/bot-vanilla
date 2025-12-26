@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Coffee Masters</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+
+    <script src="app.js" defer type="module"></script>
+   
+    <link href="output.css" rel="stylesheet">
+
+
+    <link rel="manifest" href="app.webmanifest">
+    <link rel="apple-touch-icon" href="images/image_of_a_robot_using_a_computer (1).png">
+    <link rel="icon" href="images/image_of_a_robot_using_a_computer (1).png">
+</head>
+
+<body>
+
+    <main>        
+    </main>
+
+    <template id="home-page-template">
+        <!--Header section-->
+        <header class="fixed inset-x-0 top-0 z-30 bg-slate-950/60 backdrop-blur border-b border-slate-800">
+            <div class="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between gap-6">
+                <a href="/" class="flex items-center gap-3">
+                    <img src="images/image_of_a_robot_using_a_computer (1).png" class="h-8 w-auto" alt="DTRADES">
+                    <span class="sr-only">DTRADES</span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                    <a href="#products" class="hover:text-white transition-colors">Products</a>
+                    <a href="#solutions" class="hover:text-white transition-colors">Solutions</a>
+                    <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <button id="header-sign-in" type="button" class="px-4 py-2 rounded-lg border border-slate-700 text-white hover:border-purple-400 hover:text-purple-400 transition-colors font-semibold tracking-wide">
+                        Sign in
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white h-screen px-6 relative overflow-hidden flex flex-col items-center justify-center" style="background-image: url('images/image_of_a_robot_using_a_computer.png'); background-size: cover; background-position: center;">
+            <!-- Semi-transparent overlay for text readability -->
+            <div class="absolute inset-0 bg-black/60 pointer-events-none"></div>
+            <!-- Content wrapper with relative positioning so it appears above overlay -->
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6">Welcome to <span class="text-purple-400">DTRADES</span></h2>
+                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10">Trade the news before it happens. Do not be held back by work. Trade ANYTHING, ANYTIME.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button id="contact-sales" class="px-8 py-3 border-2 border-purple-400 text-purple-400 rounded-lg hover:bg-purple-400 hover:text-white transition-all duration-300 font-semibold">Contact sales for solutions</button>
+                    <button id="start-trading" class="px-8 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-all duration-300 font-semibold shadow-lg shadow-purple-500/30">Start Trading</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trading Overview Section -->
+        <section class="h-screen px-6 bg-slate-800 flex flex-col items-center justify-center">
+            <div class="w-full">
+           <!--Tabs-->
+           <div class="flex flex-wrap gap-4 justify-center mb-10">
+                <button class="tab-button active px-6 py-3 rounded-full border-2 border-gray-600 text-white hover:border-purple-400 hover:text-purple-400 transition-all duration-300 font-semibold" data-tab="algobulls">AlgoBulls Overview</button>
+                <button class="tab-button px-6 py-3 rounded-full border-2 border-gray-600 text-white hover:border-purple-400 hover:text-purple-400 transition-all duration-300 font-semibold" data-tab="odyssey">Odyssey Overview</button>
+                <button class="tab-button px-6 py-3 rounded-full border-2 border-gray-600 text-white hover:border-purple-400 hover:text-purple-400 transition-all duration-300 font-semibold" data-tab="phoenix">Phoenix Overview</button>
+           </div>
+           <!--Video container-->
+           <div class="max-w-4xl mx-auto">
+                <div class="aspect-video bg-slate-700 rounded-2xl flex items-center justify-center border border-slate-600 shadow-xl"><span class="text-gray-400 text-lg">YT Video Placeholder</span></div>
+           </div>
+            </div>
+        </section>
+
+        <!-- Who's DTRADES For Section -->
+        <section class="h-screen px-6 bg-slate-900 flex flex-col items-center justify-center">
+            <div class="w-full">
+                <h3 class="text-3xl font-bold text-center text-white mb-12">Who's DTRADES made for</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-purple-500 transition-all duration-300 hover:-translate-y-2">
+                        <h4 class="text-xl font-bold text-purple-400 mb-4">For the busy professional</h4>
+                        <p class="text-gray-300">Trade on the go with our mobile app. Never miss a trading opportunity again.</p>
+                    </div>
+                    <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-purple-500 transition-all duration-300 hover:-translate-y-2">
+                        <h4 class="text-xl font-bold text-purple-400 mb-4">For the aspiring trader</h4>
+                        <p class="text-gray-300">Learn from the best with our educational resources and expert insights.</p>
+                    </div>
+                    <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-purple-500 transition-all duration-300 hover:-translate-y-2">
+                        <h4 class="text-xl font-bold text-purple-400 mb-4">For hobbyists</h4>
+                        <p class="text-gray-300">For those who just love trading</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Section -->
+        <section class="h-screen px-6 bg-slate-900 flex flex-col items-center justify-center">
+            <div class="max-w-6xl mx-auto w-full">
+                <!-- Gradient border container -->
+                <div class="relative p-1 rounded-3xl bg-gradient-to-r from-amber-500 via-purple-500 to-cyan-500">
+                    <!-- Inner content box -->
+                    <div class="bg-slate-900 rounded-3xl p-8 md:p-12">
+                        <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+                            <!-- Robot Image -->
+                            <div class="flex-shrink-0">
+                                <img src="images/Avatar.png" alt="AI Assistant" class="w-64 h-64 object-contain">
+                            </div>
+                            
+                            <!-- Content -->
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-4">
+                                    <span class="text-3xl">💬</span>
+                                    <h3 class="text-2xl md:text-3xl font-bold text-white">
+                                        Have a question? Ask <span class="bg-gradient-to-r from-amber-400 to-amber-500 bg-clip-text text-transparent">Algo</span><span class="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Buddy</span> — Your Smart Algo Assistant
+                                    </h3>
+                                </div>
+                                
+                                <p class="text-gray-300 mb-6">Our <span class="font-semibold text-white">AI-powered</span> chat bot can help you with:</p>
+                                
+                                <!-- Two column feature list -->
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                                    <div class="flex items-center gap-3">
+                                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-500/20 flex items-center justify-center">
+                                            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                            </svg>
+                                        </div>
+                                        <span class="text-gray-300">Choosing the right product</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-500/20 flex items-center justify-center">
+                                            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                            </svg>
+                                        </div>
+                                        <span class="text-gray-300">Understanding platform features</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-500/20 flex items-center justify-center">
+                                            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                            </svg>
+                                        </div>
+                                        <span class="text-gray-300">Clarifying strategy-building steps</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-500/20 flex items-center justify-center">
+                                            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                            </svg>
+                                        </div>
+                                        <span class="text-gray-300">Live help—24/7</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Open Chat Button -->
+                                <button class="px-8 py-3 border-2 border-white text-white rounded-lg hover:bg-white hover:text-slate-900 transition-all duration-300 font-semibold inline-flex items-center gap-2">
+                                    Open Chat
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="h-screen px-6 bg-slate-800 flex flex-col items-center justify-center">
+            <div class="w-full">
+                <h3 class="text-3xl font-bold text-center text-white mb-12">Features that matter</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <div class="bg-slate-900 p-8 rounded-2xl border border-slate-700 hover:shadow-lg hover:shadow-purple-500/10 transition-all duration-300">
+                        <h4 class="text-xl font-bold text-white mb-4">Real-time market data</h4>
+                        <p class="text-gray-400">Stay ahead with up-to-the-minute market information.</p>
+                    </div>
+                    <div class="bg-slate-900 p-8 rounded-2xl border border-slate-700 hover:shadow-lg hover:shadow-purple-500/10 transition-all duration-300">
+                        <h4 class="text-xl font-bold text-white mb-4">Advanced charting tools</h4>
+                        <p class="text-gray-400">Analyze trends and make informed decisions with our powerful charting features.</p>
+                    </div>
+                    <div class="bg-slate-900 p-8 rounded-2xl border border-slate-700 hover:shadow-lg hover:shadow-purple-500/10 transition-all duration-300">
+                        <h4 class="text-xl font-bold text-white mb-4">Customizable alerts</h4>
+                        <p class="text-gray-400">Set alerts for price movements, news events, and more to stay informed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="h-screen px-6 bg-slate-900 flex flex-col items-center justify-center">
+            <div class="w-full">
+                <h3 class="text-3xl font-bold text-center text-white mb-12">Testimonials</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <div class="bg-slate-800 p-8 rounded-2xl border-l-4 border-purple-500">
+                        <p class="text-gray-300 italic mb-4">"DTRADES has transformed the way I trade. The real-time data and advanced tools are a game-changer!"</p>
+                        <h4 class="text-purple-400 font-semibold">- Alex P.</h4>
+                    </div>
+                    <div class="bg-slate-800 p-8 rounded-2xl border-l-4 border-purple-500">
+                        <p class="text-gray-300 italic mb-4">"As a busy professional, DTRADES allows me to trade on the go without missing opportunities."</p>
+                        <h4 class="text-purple-400 font-semibold">- Jamie L.</h4>
+                    </div>
+                    <div class="bg-slate-800 p-8 rounded-2xl border-l-4 border-purple-500">
+                        <p class="text-gray-300 italic mb-4">"The educational resources provided by DTRADES have helped me become a more confident trader."</p>
+                        <h4 class="text-purple-400 font-semibold">- Sam K.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-10 px-6 bg-slate-950 border-t border-slate-800">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-gray-500">&copy; 2024 DTRADES. All rights reserved.</p>
+                <nav class="flex gap-6">
+                    <a href="/about" class="text-gray-400 hover:text-purple-400 transition-colors">About Us</a>
+                    <a href="/contact" class="text-gray-400 hover:text-purple-400 transition-colors">Contact</a>
+                    <a href="/privacy" class="text-gray-400 hover:text-purple-400 transition-colors">Privacy Policy</a>
+                </nav>
+            </div>
+        </footer>
+    </template>
+
+    <template id="trade-page-template">
+        <div class="min-h-screen bg-slate-900 flex">
+            <!-- Left Sidebar -->
+            <aside class="w-64 bg-slate-950 border-r border-slate-800 p-4 hidden lg:block">
+                <div class="mb-8">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 bg-yellow-500 rounded-lg flex items-center justify-center text-white font-bold">
+                            D
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold">DTRADES</h3>
+                            <p class="text-xs text-gray-500">Paper Trading</p>
+                        </div>
+                    </div>
+                </div>
+
+                <nav class="space-y-2">
+                    <a href="/" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>🏠</span> Home
+                    </a>
+                    <a href="/trade" class="flex items-center gap-3 px-4 py-2 bg-slate-800 text-white rounded-lg">
+                        <span>💼</span> Account
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>🔗</span> Connect
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>⚡</span> Plans & Features
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>🔧</span> API
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>👥</span> Community
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>💬</span> Support
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-400 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <span>⚖️</span> Legal
+                    </a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="flex-1 overflow-auto">
+                <div class="p-6">
+                    <!-- Alert Banners -->
+                    <div class="bg-blue-500/10 border border-blue-500/20 rounded-lg p-4 mb-4">
+                        <p class="text-blue-400 text-sm">ℹ️ You are on Paper Trading, no real money is being used.</p>
+                    </div>
+                    
+                    <div class="bg-blue-500/10 border border-blue-500/20 rounded-lg p-4 mb-6 flex items-center justify-between">
+                        <p class="text-blue-400 text-sm">ℹ️ Apply for your Live account</p>
+                        <button class="px-4 py-2 bg-yellow-500 text-black rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+                            Apply Now →
+                        </button>
+                    </div>
+
+                    <!-- Portfolio Section -->
+                    <div class="bg-slate-800 rounded-xl p-6 mb-6">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-white text-lg font-semibold">Your portfolio</h2>
+                            <div class="flex gap-2">
+                                <button class="px-3 py-1 text-sm text-gray-400 hover:text-white">1D</button>
+                                <button class="px-3 py-1 text-sm text-gray-400 hover:text-white">1M</button>
+                                <button class="px-3 py-1 text-sm text-gray-400 hover:text-white">1Y</button>
+                                <button class="px-3 py-1 text-sm text-white border-b-2 border-purple-500">All</button>
+                                <button class="px-3 py-1 text-sm text-gray-400 hover:text-white">🔄</button>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="text-3xl font-bold text-white mb-1">$ 99,370.32</div>
+                            <div class="text-sm text-gray-500">December 22, 04:31 PM EAT</div>
+                        </div>
+
+                        <!-- Chart Placeholder -->
+                        <div class="h-48 bg-slate-700/30 rounded-lg flex items-end p-4 relative">
+                            <div class="absolute inset-0 flex items-end justify-around px-4 pb-4">
+                                <div class="w-1 bg-purple-500 h-16"></div>
+                                <div class="w-1 bg-purple-500 h-24"></div>
+                                <div class="w-1 bg-purple-500 h-12"></div>
+                                <div class="w-1 bg-purple-500 h-32"></div>
+                                <div class="w-1 bg-purple-500 h-20"></div>
+                                <div class="w-1 bg-purple-500 h-28"></div>
+                            </div>
+                            <div class="absolute bottom-2 left-4 text-xs text-gray-500">12 PM</div>
+                            <div class="absolute bottom-2 right-24 text-xs text-gray-500">1 PM</div>
+                            <div class="absolute bottom-2 right-4 text-xs text-gray-500">4 PM</div>
+                        </div>
+                    </div>
+
+                    <!-- Info Cards -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Balances Card -->
+                        <div class="bg-slate-800 rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-white font-semibold flex items-center gap-2">
+                                    💰 Balances
+                                </h3>
+                                <span class="text-yellow-500">→</span>
+                            </div>
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="text-xs text-gray-500">Buying Power</div>
+                                    <div class="text-white font-semibold">$197,374.33</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-500">Cash</div>
+                                    <div class="text-white font-semibold">$99,370.32</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-500">Daily Change</div>
+                                    <div class="text-white font-semibold">0%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interest Paid Card -->
+                        <div class="bg-slate-800 rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-white font-semibold flex items-center gap-2">
+                                    📊 Interest Paid
+                                </h3>
+                                <span class="text-yellow-500">→</span>
+                            </div>
+                        </div>
+
+                        <!-- Stock Lending Card -->
+                        <div class="bg-slate-800 rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-white font-semibold flex items-center gap-2">
+                                    📈 Stock Lending
+                                </h3>
+                                <span class="text-yellow-500">→</span>
+                            </div>
+                            <div class="text-xs text-gray-500">$0</div>
+                        </div>
+
+                        <!-- High Yield Cash Card -->
+                        <div class="bg-slate-800 rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-white font-semibold flex items-center gap-2">
+                                    💵 High Yield Cash
+                                </h3>
+                                <span class="text-yellow-500">→</span>
+                            </div>
+                            <div class="text-xs text-gray-500">$0</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Right Sidebar - Trading Form -->
+            <aside class="w-96 bg-slate-950 border-l border-slate-800 p-6 overflow-auto">
+                <div class="mb-6">
+                    <div class="bg-slate-800 rounded-lg p-4 mb-4">
+                        <h3 class="text-white font-semibold mb-2">⚡ Trade Options Commission Free</h3>
+                        <p class="text-sm text-gray-400 mb-3">Build strategies like straddles, butterflies, and spreads with our Trading API and Dashboard. Read our options trading guide to get started.</p>
+                        <button class="px-4 py-2 bg-yellow-500 text-black rounded-lg font-semibold hover:bg-yellow-400 transition-colors w-full">
+                            Apply Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Buy/Sell Tabs -->
+                <div class="flex gap-2 mb-6">
+                    <button class="flex-1 py-2 bg-green-600 text-white rounded-lg font-semibold">Buy</button>
+                    <button class="flex-1 py-2 bg-slate-800 text-gray-400 rounded-lg font-semibold hover:bg-slate-700">Sell</button>
+                </div>
+
+                <!-- Trading Form -->
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Symbol</label>
+                        <input type="text" value="AAPL" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white focus:border-purple-500 focus:outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Market Price</label>
+                        <div class="text-2xl font-bold text-white">$273.29</div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Quantity</label>
+                        <input type="number" value="1" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white focus:border-purple-500 focus:outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Order Type</label>
+                        <select class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white focus:border-purple-500 focus:outline-none">
+                            <option>Market</option>
+                            <option>Limit</option>
+                            <option>Stop</option>
+                            <option>Stop Limit</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Choose how to buy</label>
+                        <div class="flex gap-4">
+                            <label class="flex items-center gap-2 text-white">
+                                <input type="radio" name="buyType" checked class="text-purple-500">
+                                <span>Shares</span>
+                            </label>
+                            <label class="flex items-center gap-2 text-white">
+                                <input type="radio" name="buyType" class="text-purple-500">
+                                <span>Dollars</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Time in Force</label>
+                        <select class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white focus:border-purple-500 focus:outline-none">
+                            <option>DAY</option>
+                            <option>GTC</option>
+                            <option>IOC</option>
+                            <option>FOK</option>
+                        </select>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800">
+                        <div class="flex justify-between mb-2">
+                            <span class="text-gray-400">Estimated Cost</span>
+                            <span class="text-white font-semibold">$273.29</span>
+                        </div>
+                        <div class="flex justify-between mb-4">
+                            <span class="text-gray-400">Buying Power</span>
+                            <span class="text-white font-semibold">$197,374.33</span>
+                        </div>
+                        <button class="w-full py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition-colors">
+                            Review Order
+                        </button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </template>
+
+    <template id="bot-trade-template">
+        <form>
+            <label for="name">Your Name</label>
+            <input name="name" required>
+            <label for="phone">Your Phone Number</label>
+            <input name="phone" type="tel">
+            <label for="email">Your Email</label>
+            <input name="email" type="email">
+            <button type="submit">Place Order</button>
+        </form>
+    </template>
+
+    <template id="history-page-template">
+        <header>   
+            <a href="#" onclick="app.router.go('/'); event.preventDefault()">&lt; Back</a>
+            <h2></h2>
+            <a></a>
+        </header>
+        <img src="">
+        <p class="description"></p>
+        <p class="price"></p>
+        <button>Add to cart</button>
+    </template>
+
+    <template id="profile-page-template">
+        <li>
+            <p class='qty'></p>
+            <p class='name'></p>
+            <p class='price'></p>
+            <p class='toolbar'>
+                <a href="#" class="delete-button">
+                    🗑️
+                </a>
+            </p>
+        </li>
+    </template>
+
+    <template id="about-page-template">
+        <li>
+            <p class='qty'></p>
+            <p class='name'></p>
+            <p class='price'></p>
+            <p class='toolbar'>
+                <a href="#" class="delete-button">
+                    🗑️
+                </a>
+            </p>
+        </li>
+    </template>
+</body>
+</html>
